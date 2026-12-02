@@ -187,6 +187,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Solscan          | Explorer     | Solscan           | [Link](https://solscan.io/)          | The user-friendly and real-time scanning tool for the Solana Ecosystem           |
 | SolanaFM         | Explorer     | SolanaFM          | [Link](https://solana.fm/)           | A friendly Solana explorer                                                       |
 | Solana Beach     | Explorer     | solanabeach.io    | [Link](https://solanabeach.io/)      | Public Solana explorer for network health, validators, wallets and tokens        |
+| Ubik Explorer    | Explorer     | Ubik Capital      | [Link](https://solscan.ubik.capital) | Solana explorer for blocks, transactions, tokens and validators, with network statistics |
 | Dissonnance      | Explorer     | Harmonic          | [Link](https://explorer.harmonic.gg) | Solana block explorer built by Harmonic                                          |
 | OKX Link         | Explorer     | OKX               | [Link](https://www.oklink.com/solana)| Multichain block explorer with Solana support                                    |
 | SOL CLI Explorer | Explorer     | cavemanloverboy   | [Link](https://github.com/cavemanloverboy/sol) | A command line explorer for the Solana blockchain                      |
