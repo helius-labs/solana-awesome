@@ -176,6 +176,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Wallet Adapter           | Framework | Anza              | [Link](https://github.com/anza-xyz/wallet-adapter)                                 | Modular TypeScript wallet adapters and components for Solana applications                                                              |
 | Rust Wallet Adapter      | Framework | 448-OG            | [Link](https://github.com/JamiiDao/SolanaWalletAdapter)                            | A Rust library implementing the wallet-adapter standard with templates for Dioxus, Yew and Sycamore                                    |
 | Solana VS Code Extension | Tool      | Ackee Blockchain  | [Link](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana) | First VS Code extension for Solana with real-time security analysis (9 detectors) and Trident fuzz coverage visualization              |
+| Web3 Legal Red-Flag Checker | Tool   | Tai Tran          | [Link](https://github.com/trantai2911-ai/web3-legal-redflag-checker)             | Zero-dependency CLI to scan Solana & Web3 dApp Terms, token docs, KOL briefs, and DAO grants for 12 legal compliance red flags          |
 
 
 ### Explorers
