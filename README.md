@@ -130,6 +130,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Solana Auditing and Security Resources                        | GitHub Repo | 0xsanny             | [Link](https://github.com/0xsanny/solsec)                                          | A collection of resources to study Solana smart contract security, auditing, and exploits                                      |
 | Solana: An Auditor's Introduction                             | Article     | OtterSec            | [Link](https://osec.io/blog/2022-03-14-solana-security-intro)                      | A security-focused introduction to Solana, exploring the underlying runtime environment, security boundaries, and implications |
 | Solana Smart Contracts: Common Pitfalls and How to Avoid Them | Article     | Neodyme             | [Link](https://neodyme.io/en/blog/solana_common_pitfalls/#intro)                   | A short introduction to common Solana security pitfalls and their mitigation                                                   |
+| Solana Pre-Launch Security Checklist                          | Article     | Orivions            | [Link](https://orivions.com/blog/solana-pre-launch-security-checklist)             | 15 checks before mainnet: upgrade authority multisig, token authorities, verifiable builds, monitoring and incident response   |
 
 
 ### Crates and SDKs
@@ -176,6 +177,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Wallet Adapter           | Framework | Anza              | [Link](https://github.com/anza-xyz/wallet-adapter)                                 | Modular TypeScript wallet adapters and components for Solana applications                                                              |
 | Rust Wallet Adapter      | Framework | 448-OG            | [Link](https://github.com/JamiiDao/SolanaWalletAdapter)                            | A Rust library implementing the wallet-adapter standard with templates for Dioxus, Yew and Sycamore                                    |
 | Solana VS Code Extension | Tool      | Ackee Blockchain  | [Link](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana) | First VS Code extension for Solana with real-time security analysis (9 detectors) and Trident fuzz coverage visualization              |
+| Solana Audit Cost Calculator | Tool      | Orivions          | [Link](https://orivions.com/tools/solana-audit-cost-calculator)                    | Free estimate of Solana audit cost and timeline from lines of code, complexity and framework                                           |
 
 
 ### Explorers
