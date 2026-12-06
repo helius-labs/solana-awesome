@@ -205,6 +205,7 @@ More info: [Top Solana Block Explorers (2026)](https://www.helius.dev/blog/top-s
 | Title              | Type                                  | Author(s)  | Link                                             | Description                                                                                                                     |
 | ------------------ | ------------------------------------- | ---------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
 | Chainstack Compare | Node performance monitoring dashboard | Chainstack | [Link](https://compare.chainstack.com/dashboard) | node RPC performance comparison dashboard across time for Solana nodes from key providers, including transaction landing rates. |
+| Solana Long-Tail Observatory | Liquidity forensics & SPL/Token-2022 audit dashboard | xgbtxy | [Link](https://github.com/xgbtxy/solana-longtail-observatory) | Open-source (MIT) live dashboard (https://xgbtxy.github.io/solana-longtail-observatory/) for Solana long-tail liquidity survival forensics, wash-volume anomaly detection, and SPL/Token-2022 mint authority audits powered by CoinGecko API. |
 
 
 ### Gaming
