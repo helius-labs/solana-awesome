@@ -176,6 +176,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Wallet Adapter           | Framework | Anza              | [Link](https://github.com/anza-xyz/wallet-adapter)                                 | Modular TypeScript wallet adapters and components for Solana applications                                                              |
 | Rust Wallet Adapter      | Framework | 448-OG            | [Link](https://github.com/JamiiDao/SolanaWalletAdapter)                            | A Rust library implementing the wallet-adapter standard with templates for Dioxus, Yew and Sycamore                                    |
 | Solana VS Code Extension | Tool      | Ackee Blockchain  | [Link](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana) | First VS Code extension for Solana with real-time security analysis (9 detectors) and Trident fuzz coverage visualization              |
+| SolSpread v2             | Tool      | janitestkr-collab | [Link](https://github.com/janitestkr-collab/solspread)                             | Open-source (MIT) non-custodial Solana RWA arbitrage, perp basis carry, TWAP liquidity-cliff slicer, wallet slippage auditor, and survivorship-free backtester with Solana Blinks v2.1.3 endpoints |
 
 
 ### Explorers
