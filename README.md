@@ -189,6 +189,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Solana Beach     | Explorer     | solanabeach.io    | [Link](https://solanabeach.io/)      | Public Solana explorer for network health, validators, wallets and tokens        |
 | Dissonnance      | Explorer     | Harmonic          | [Link](https://explorer.harmonic.gg) | Solana block explorer built by Harmonic                                          |
 | OKX Link         | Explorer     | OKX               | [Link](https://www.oklink.com/solana)| Multichain block explorer with Solana support                                    |
+| Codex Scan       | Explorer     | Codex             | [Link](https://scan.codex.io/sol)    | Inspect decoded Solana instructions, token transfers and swaps                  |
 | SOL CLI Explorer | Explorer     | cavemanloverboy   | [Link](https://github.com/cavemanloverboy/sol) | A command line explorer for the Solana blockchain                      |
 | Jito MEV Explorer | MEV Explorer | Jito              | [Link](https://explorer.jito.wtf/)   | Jito bundle and arbitrage explorer                                              |
 | Firedancer Reports | Validator Explorer | Firedancer | [Link](https://reports.firedancer.io/) | Solana validator metrics, revenue, and client/version statistics              |
