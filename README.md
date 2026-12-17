@@ -359,3 +359,5 @@ More info: [Top Solana Block Explorers (2026)](https://www.helius.dev/blog/top-s
 | What is the State Growth Problem on Solana     | Article | Anatoly Yakovenko | [Link](https://x.com/aeyakovenko/status/1796569211273445619) | A X (Twitter) article covering the rapid growth of Solana's state and potential solutions                                          |
 
 
+
+- [Blix Trade Solana OSS Tools](https://github.com/blixtrade) - Zero-dependency, read-only CLI tools, SDKs and MCP servers for Solana token analysis: on-chain rug & Token-2022 checker (`solana-rug-checker`), holder bubble maps (`solana-bubble-map`), wallet PnL (`solana-pnl-tracker`) and `pump-fun-mcp`.
