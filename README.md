@@ -14,6 +14,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
   - [Dev Tooling](#dev-tooling)
   - [Explorers](#explorers)
   - [Performance dashboards](#performance-dashboards)
+  - | SolanaAnchorTutorial | Guide | Fone (0xF1) | [Link](https://github.com/fonecc/SolanaAnchorTutorial) | A 27-lesson hands-on Solana & Anchor migration guide for EVM and Foundry developers (Solidity to Anchor, ERC-20 to SPL, Uniswap to Solana DeFi) |
   - [Gaming](#gaming)
 - [Compression](#compression)
 - [Solana Mobile](#solana-mobile)
