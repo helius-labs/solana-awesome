@@ -130,7 +130,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Solana Auditing and Security Resources                        | GitHub Repo | 0xsanny             | [Link](https://github.com/0xsanny/solsec)                                          | A collection of resources to study Solana smart contract security, auditing, and exploits                                      |
 | Solana: An Auditor's Introduction                             | Article     | OtterSec            | [Link](https://osec.io/blog/2022-03-14-solana-security-intro)                      | A security-focused introduction to Solana, exploring the underlying runtime environment, security boundaries, and implications |
 | Solana Smart Contracts: Common Pitfalls and How to Avoid Them | Article     | Neodyme             | [Link](https://neodyme.io/en/blog/solana_common_pitfalls/#intro)                   | A short introduction to common Solana security pitfalls and their mitigation                                                   |
-
+| TxGuard | Security Tool / MCP | TxGuard | https://github.com/idioma/txguard | Open-source pre-sign transaction, SPL/Token-2022 honeypot, address, and VersionedTransaction v0 security firewall for AI agents on Solana and 6 EVM chains (REST, MCP, A2A, x402). |
 
 ### Crates and SDKs
 
