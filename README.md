@@ -176,6 +176,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Wallet Adapter           | Framework | Anza              | [Link](https://github.com/anza-xyz/wallet-adapter)                                 | Modular TypeScript wallet adapters and components for Solana applications                                                              |
 | Rust Wallet Adapter      | Framework | 448-OG            | [Link](https://github.com/JamiiDao/SolanaWalletAdapter)                            | A Rust library implementing the wallet-adapter standard with templates for Dioxus, Yew and Sycamore                                    |
 | Solana VS Code Extension | Tool      | Ackee Blockchain  | [Link](https://marketplace.visualstudio.com/items?itemName=AckeeBlockchain.solana) | First VS Code extension for Solana with real-time security analysis (9 detectors) and Trident fuzz coverage visualization              |
+| perp-dex-analytics-toolkit | Tool | Vesper by SypherScore | [Link](https://github.com/sdsaw3/perp-dex-analytics-toolkit) | Zero-dependency Python CLI and read-only MCP client for Solana perp DEX analytics, Imperial Legatus held-volume sizing, and 24/7 stock perps spreads |
 
 
 ### Explorers
