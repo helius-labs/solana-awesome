@@ -193,6 +193,7 @@ A comprehensive, factual resource hub for anyone interested in learning about an
 | Jito MEV Explorer | MEV Explorer | Jito              | [Link](https://explorer.jito.wtf/)   | Jito bundle and arbitrage explorer                                              |
 | Firedancer Reports | Validator Explorer | Firedancer | [Link](https://reports.firedancer.io/) | Solana validator metrics, revenue, and client/version statistics              |
 | Validators.app   | Validator Explorer | Block Logic | [Link](https://validators.app)       | Solana validator metrics and network health                                      |
+| SONDA            | Validator Explorer | Solya       | [Link](https://sonda.network)        | Where Solana validators run: stake by hosting provider, city and country, missed votes, moves and outages, on four clusters |
 | ibrl.wtf         | Validator Explorer | Jito        | [Link](https://ibrl.wtf/)            | Analyze block-building behavior across Solana validators                         |
 | WormholeScan     | Bridge Explorer | Wormhole       | [Link](https://wormholescan.io)      | Track cross-chain transfers, tokens, and programs                                |
 
